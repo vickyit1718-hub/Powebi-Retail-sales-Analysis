@@ -35,5 +35,5 @@ This project analyzes retail sales data using Microsoft Power BI. It helps under
 This project provides insights into retail business performance through interactive Power BI dashboards.
 
 ## Author
-Kirubakaran
+vignesh R
 
