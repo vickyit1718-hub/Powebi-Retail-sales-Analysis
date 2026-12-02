@@ -30,7 +30,7 @@ Retail Sales Analysis Dashboard developed using Microsoft Power BI to analyze sa
 [📥 Click Here to Download Power BI Project](Retail-Sales-Analysis.pbix)
 
 ### Dataset
-[📥 Download Dataset](Dataset.xlsx)
+[📥 Download Dataset](Retail-Dataset.xlsx)
 
 ### Dashboard Screenshot
 [🖼️ View Dashboard Screenshot](Dashboard_Screenshot.png)
@@ -46,7 +46,7 @@ Retail Sales Analysis Dashboard developed using Microsoft Power BI to analyze sa
 
 ## 👨‍💻 Author
 
-**Kirubakaran M**
+**VIGNESH R**
 
 Aspiring Data Analyst
 
