@@ -34,8 +34,7 @@ The dashboard helps understand sales performance, product performance, and busin
 - Product-wise analysis
 - Visual representation of business data
 
-## Author
-Vignesh R
+
 
 ## Conclusion
 This project demonstrates my practical skills in data analysis, data visualization, and Power BI dashboard development.
