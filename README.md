@@ -1,40 +1,53 @@
 
-# Retail Sales Analysis Dashboard | Power BI
+# 🛒 Retail Sales Analysis Dashboard – Power BI
 
-## Project Overview
-This project focuses on analyzing retail sales data using Microsoft Power BI.
-
-The dashboard helps understand sales performance, product performance, and business trends through interactive visualizations.
-
-## Tools Used
-- Microsoft Power BI
-- Microsoft Excel
-- Data Visualization
-- Data Analysis
-
-## Project Objectives
-- Analyze overall retail sales performance.
-- Understand product-wise sales.
-- Identify sales trends.
-- Track business performance.
-- Support data-driven decision making.
-
-## Dashboard Preview
+## 📊 Project Preview
 
 ![Retail Sales Dashboard](Dashboard_Screenshot.png)
 
-## Project Files
-- Retail-Sales-Analysis.pbix – Power BI Dashboard
-- Dataset.xlsx – Retail Sales Dataset
-- Dashboard_Screenshot.png – Dashboard Preview
+## 📌 About This Project
 
-## Key Features
-- Interactive Power BI dashboard
-- Sales performance analysis
-- Product-wise analysis
-- Visual representation of business data
+Retail Sales Analysis Dashboard developed using Microsoft Power BI to analyze sales performance, monthly sales, products, stores, categories, and customer orders.
 
+## 🛠️ Tools Used
+- Power BI
+- Excel
+- Power Query
+- DAX
 
+## 📈 Dashboard Pages
 
-## Conclusion
-This project demonstrates my practical skills in data analysis, data visualization, and Power BI dashboard development.
+1. Summary
+2. Monthly Sales
+3. Top Selling Product
+4. Store-wise Sales
+5. Category-wise Sales
+6. Customer Orders
+
+## 📂 Project Files
+
+### Power BI Dashboard
+[📥 Click Here to Download Power BI Project](Retail-Sales-Analysis.pbix)
+
+### Dataset
+[📥 Download Dataset](Dataset.xlsx)
+
+### Dashboard Screenshot
+[🖼️ View Dashboard Screenshot](Dashboard_Screenshot.png)
+
+## 🎯 Key Features
+
+- Sales Performance Analysis
+- Monthly Sales Analysis
+- Top Selling Product Analysis
+- Store-wise Sales Analysis
+- Category-wise Sales Analysis
+- Customer Orders Analysis
+
+## 👨‍💻 Author
+
+**Kirubakaran M**
+
+Aspiring Data Analyst
+
+Skills: Power BI | SQL | Excel | Data Analytics
