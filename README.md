@@ -1,39 +1,41 @@
 
-# Retail Sales Analysis Dashboard
+# Retail Sales Analysis Dashboard | Power BI
 
 ## Project Overview
-This project analyzes retail sales data using Microsoft Power BI. It helps understand sales performance, profit, products, stores, and customer orders.
+This project focuses on analyzing retail sales data using Microsoft Power BI.
+
+The dashboard helps understand sales performance, product performance, and business trends through interactive visualizations.
 
 ## Tools Used
 - Microsoft Power BI
 - Microsoft Excel
-- Power Query
-- DAX
+- Data Visualization
+- Data Analysis
 
-## Dashboard Pages
-1. Summary
-2. Monthly Sales
-3. Top Selling Product
-4. Store-Wise Sales
-5. Category-Wise Sales
-6. Customer Orders
+## Project Objectives
+- Analyze overall retail sales performance.
+- Understand product-wise sales.
+- Identify sales trends.
+- Track business performance.
+- Support data-driven decision making.
 
-## Key Objectives
-- Analyze total sales and profit.
-- Identify top-selling products.
-- Analyze monthly sales trends.
-- Compare store-wise performance.
-- Understand category-wise sales.
-- Analyze customer orders.
+## Dashboard Preview
+
+![Retail Sales Dashboard](Dashboard_Screenshot.png)
 
 ## Project Files
-- Retail-Sales-Analysis.pbix
-- Dashboard_Screenshot.png
-- Dataset.xlsx
+- Retail-Sales-Analysis.pbix – Power BI Dashboard
+- Dataset.xlsx – Retail Sales Dataset
+- Dashboard_Screenshot.png – Dashboard Preview
 
-## Conclusion
-This project provides insights into retail business performance through interactive Power BI dashboards.
+## Key Features
+- Interactive Power BI dashboard
+- Sales performance analysis
+- Product-wise analysis
+- Visual representation of business data
 
 ## Author
-vignesh R
+Vignesh R
 
+## Conclusion
+This project demonstrates my practical skills in data analysis, data visualization, and Power BI dashboard development.
